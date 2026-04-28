@@ -1,0 +1,15 @@
+.vs/
+.vscode/
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+*.sln
+*.VC.db
+*.opensdf
+*.suo
+*.user
+*.userosscache
+*.sdf
+*.log
